@@ -27,33 +27,21 @@ This Slack bot randomly pairs teammates for weekly coffee chats, encouraging mor
 
 1️⃣ Clone the Repository
 bash
-git clone https://github.com/yourusername/slack-coffee-bot.git
+git clone https://github.com/NaamaLap/slack-coffee-bot.git
 cd slack-coffee-bot
 
 2️⃣ Set Up a Virtual Environment
 Create a virtual environment to manage dependencies:
-  bash
-  Copy
-  Edit
   python -m venv venv
 
-Activate the virtual environment:
+Activate the virtual environment:44
 On macOS/Linux:
-  bash
-  Copy
-  Edit
   source venv/bin/activate
-  On Windows:
-  bash
-  Copy
-  Edit
+On Windows:
   venv\Scripts\activate
   
 3️⃣ Install Dependencies
 Install all required dependencies by running:
-  bash
-  Copy
-  Edit
   pip install -r requirements.txt
 
 4️⃣ Set Environment Variables
@@ -81,7 +69,7 @@ Slack notifications for the paired users
   Feedback collection from users after coffee chats
   
 📸 Demo
-Add a screenshot or GIF demonstrating how the bot works in Slack. You can upload it to GitHub or link it from an external source:
+https://github.com/user-attachments/assets/7765d968-9483-48a4-908b-5cebdd928562
 
 🤝 Contributing
 Want to improve this bot? Contributions are welcome! Feel free to submit a pull request (PR) with your changes.
@@ -92,7 +80,7 @@ Create a new branch for your feature/bugfix.
 Implement your changes.
 Open a pull request.
 📩 Contact & Socials
-💡 Made by [Your Name]
-📧 Email: your.email@example.com
-🔗 LinkedIn: your-linkedin-profile
-💻 GitHub: your-github-profile
+💡 Made by Naama Lapidot
+📧 Email: lapidot.naama@gmail.com
+🔗 LinkedIn: https://www.linkedin.com/in/nlapidot/4
+💻 GitHub: https://github.com/NaamaLap

@@ -74,8 +74,8 @@ https://github.com/user-attachments/assets/7765d968-9483-48a4-908b-5cebdd928562
 🤝 Contributing
 Want to improve this bot? Contributions are welcome! Feel free to submit a pull request (PR) with your changes.
 
-Steps to Contribute:
-Fork the repository.
+**Steps to Contribute:
+**Fork the repository.
 Create a new branch for your feature/bugfix.
 Implement your changes.
 Open a pull request.

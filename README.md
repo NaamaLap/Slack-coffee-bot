@@ -60,13 +60,13 @@ You can trigger a pairing manually by visiting the following URL:
 ✅ Current Features:
 Random pairing of users
 Firestore integration to store user data and pairings
-Scheduled weekly pairing (every Monday at 9 AM)
-Slack notifications for the paired users
 🔜 Upcoming Features:
   Opt-in & opt-out system for users
   User preferences (team-based pairing, time zone matching)
   Web dashboard for admins to monitor pairings
   Feedback collection from users after coffee chats
+  Scheduled weekly pairing (every Monday at 9 AM)
+  Slack notifications for the paired users
   
 📸 Demo
 https://github.com/user-attachments/assets/7765d968-9483-48a4-908b-5cebdd928562
